@@ -20,7 +20,7 @@ export default function App(){
             <CTA compact={true} />
           </div>
           <div className="footer-meta">
-            <p>© {new Date().getFullYear()} Yogz Parfume</p>
+            <p>© {new Date().getFullYear()} Yogzzzz Parfume</p>
             <p className="footer-note">Dapatkan parfum karakter kami — untuk pembelian chat via WhatsApp.</p>
             <div style={{marginTop:'1rem'}}>
               
